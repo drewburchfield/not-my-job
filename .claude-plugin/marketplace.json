@@ -93,10 +93,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/drewburchfield/helpscout-navigator.git",
-        "ref": "v1.1.0"
+        "ref": "v1.1.1"
       },
       "description": "HelpScout support ticket, customer, and organization tools with navigation guidance. Bundles HelpScout MCP server (17 tools) - auto-starts when plugin is enabled.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Drew Burchfield"
       },
