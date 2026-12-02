@@ -4,6 +4,30 @@ All notable changes to the not-my-job marketplace.
 
 ---
 
+## [2.13.0] - 2026-12-02
+
+### Changed
+- braintrust 1.17.1: cross-model diff audit guidance; cancel and timeouts stop everything a seat or the probe started; private per-user probe profiles and PTY helper; probe failures surface instead of reusing an old cache; safer release tagging; plugin description synced
+- project-bootstrap 1.5.2: quality-gate and the Review Suite SPEC flag unrequested defensive drift; unused quality-gate scripts removed
+- happenstance-navigator 1.0.2: bundles the Happenstance MCP server (`https://happenstance.ai/mcp`) that its skills call, under the plugin-scoped tool names
+- helpscout-navigator 1.1.1: the skill calls the bundled server's tools by their plugin-scoped names
+- openclaw-1password 2.0.2: setup runs on the macOS system bash (the migrate step used bash 4 associative arrays), and prompts no longer leak into captured answers
+- Every plugin entry now pins its release tag with `ref`, so installs get the tagged release instead of the head of the plugin's default branch
+- helpscout-navigator and openclaw-1password entries now carry their plugin.json descriptions
+
+### Releases between 2.6.6 and 2.12.0 (backfilled from git history)
+- 2.12.0 (2026-11-21): braintrust 1.17.0, peerpanel CLI, fixed brief, preflight ping
+- 2.11.0 (2026-11-21): braintrust 1.16.0, gemini-4-neon-high, gpt-6.2-astra, OpenCode 2.x
+- 2.10.1 (2026-10-23): braintrust 1.15.1, harness refresh, all pins hold
+- 2.10.0 (2026-10-16): braintrust 1.15.0, gemini-4-argon-high, `claude -p --safe-mode`
+- 2.9.0 (2026-10-07): braintrust 1.14.0, harness refresh, gpt-6.1-sol fallback, agy hooks
+- 2.8.0 (2026-09-22): braintrust 1.13.0, xAI via Cursor CLI, Opus 5.5 peer
+- 2.7.0 (2026-09-16): braintrust 1.12.0, identity isolation, gpt-6-astra, opus-4.8-1m peer
+
+Earlier gaps: 1password-management 1.3.0 landed on 2026-08-03 (before 2.6.6) without a marketplace version bump, and a 2026-07-10 commit had already used 2.7.0 for 1password-management 1.2.1 before later releases restarted at 2.6.3.
+
+---
+
 ## [2.6.6] - 2026-08-22
 
 ### Changed
