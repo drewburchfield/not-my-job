@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Workflow plugins for Claude Code and other AI coding assistants",
-    "version": "2.12.0",
+    "version": "2.13.0",
     "archived": [
       {
         "name": "linkedin-message-triage",
@@ -32,7 +32,8 @@
       "name": "subscription-cleanse",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/subscription-cleanse.git"
+        "url": "https://github.com/drewburchfield/subscription-cleanse.git",
+        "ref": "v1.0.7"
       },
       "description": "Comprehensive subscription audit with bank CSV analysis and email reconnaissance",
       "version": "1.0.7",
@@ -46,10 +47,11 @@
       "name": "braintrust",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/braintrust.git"
+        "url": "https://github.com/drewburchfield/braintrust.git",
+        "ref": "v1.17.1"
       },
       "description": "Orchestrate other AI CLIs (Antigravity/agy, Codex, Cursor CLI or Grok for xAI, OpenCode, Claude Code) for second opinions, research, and codebase analysis. No Gemini CLI. One command (peerpanel) runs the panel from a fixed brief. Identity-isolated, read-only peers.",
-      "version": "1.17.0",
+      "version": "1.17.1",
       "author": {
         "name": "Drew Burchfield"
       },
@@ -60,7 +62,8 @@
       "name": "1password-management",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/1password-management.git"
+        "url": "https://github.com/drewburchfield/1password-management.git",
+        "ref": "v1.3.0"
       },
       "description": "1Password CLI (op) for agents: auth, item CRUD, secret references, op run/inject/read, service accounts, Environments, SSH & Git signing",
       "version": "1.3.0",
@@ -74,7 +77,8 @@
       "name": "readme-craft",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/readme-craft.git"
+        "url": "https://github.com/drewburchfield/readme-craft.git",
+        "ref": "v1.0.6"
       },
       "description": "Write clean, human-sounding README files for personal and open source projects",
       "version": "1.0.6",
@@ -88,9 +92,10 @@
       "name": "helpscout-navigator",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/helpscout-navigator.git"
+        "url": "https://github.com/drewburchfield/helpscout-navigator.git",
+        "ref": "v1.1.0"
       },
-      "description": "HelpScout support ticket search with guidance for correct tool usage. Bundles HelpScout MCP server - auto-starts when plugin is enabled.",
+      "description": "HelpScout support ticket, customer, and organization tools with navigation guidance. Bundles HelpScout MCP server (17 tools) - auto-starts when plugin is enabled.",
       "version": "1.1.0",
       "author": {
         "name": "Drew Burchfield"
@@ -102,10 +107,11 @@
       "name": "project-bootstrap",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/project-bootstrap.git"
+        "url": "https://github.com/drewburchfield/project-bootstrap.git",
+        "ref": "v1.5.2"
       },
       "description": "Auto-detect project language, set up quality tooling and stop hooks, multi-harness Review Suite quality-gate/ship-loop/supervision-loop, docs drift",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "author": {
         "name": "Drew Burchfield"
       },
@@ -116,10 +122,11 @@
       "name": "happenstance-navigator",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/happenstance-navigator.git"
+        "url": "https://github.com/drewburchfield/happenstance-navigator.git",
+        "ref": "v1.0.2"
       },
       "description": "Network intelligence: research people, search professional networks, and run compound workflows (deep search, warm intros, meeting prep, network scanning, batch prospecting). Bundles Happenstance MCP server.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Drew Burchfield"
       },
@@ -130,10 +137,11 @@
       "name": "openclaw-1password",
       "source": {
         "source": "url",
-        "url": "https://github.com/drewburchfield/openclaw-1password.git"
+        "url": "https://github.com/drewburchfield/openclaw-1password.git",
+        "ref": "v2.0.2"
       },
-      "description": "Secure OpenClaw with 1Password service accounts using SecretRef exec providers. Includes setup automation, environment diagnosis, and repair tools.",
-      "version": "2.0.1",
+      "description": "Secure OpenClaw with 1Password service accounts using direct-op SecretRef exec providers. Includes setup automation, environment diagnosis, and repair tools.",
+      "version": "2.0.2",
       "author": {
         "name": "Drew Burchfield"
       },
